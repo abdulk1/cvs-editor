@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* USPS Primary Colors */
+  --usps-blue: #333366;
+  --usps-white: #FFFFFF;
+  --usps-black: #000000;
+
+  /* USPS Secondary Colors */
+  --usps-red: #E71921;
+  --usps-green: #218748;
+  --usps-accent-blue: #3573B1;
+  --usps-link-blue: #005EA2;
+
+  /* USPS Functional Grays */
+  --usps-gray-light: #F7F7F7;
+  --usps-gray-hover: #EDEDED;
+  --usps-gray-dark: #D8D8D8;
+  --usps-gray-form: #999999;
+  --usps-gray-text: #595959;
+
+  /* Semantic aliases */
+  --color-primary: var(--usps-blue);
+  --color-primary-hover: #252550;
+  --color-success: var(--usps-green);
+  --color-success-hover: #1a6b39;
+  --color-danger: var(--usps-red);
+  --color-danger-hover: #c7151c;
+  --color-secondary: var(--usps-gray-text);
+  --color-secondary-hover: #4a4a4a;
+  --color-error-bg: #fef2f2;
+  --color-error-border: var(--usps-red);
+  --color-border: var(--usps-gray-dark);
+  --color-header-bg: var(--usps-gray-light);
+  --color-bg: var(--usps-white);
+  --color-text: var(--usps-black);
+  --color-text-muted: var(--usps-gray-text);
+  --color-link: var(--usps-accent-blue);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --radius: 4px;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.375;
+  color: var(--color-text);
+  background: var(--usps-gray-light);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Typography following USPS guidelines */
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+h5 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+h6 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--usps-blue);
+}
+
+a {
+  color: var(--usps-accent-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

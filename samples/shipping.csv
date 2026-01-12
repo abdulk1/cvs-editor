@@ -1,0 +1,21 @@
+order_id,status,priority,customer_email,tracking_number,weight_kg,destination_country,ship_date,notes
+ORD-001,PENDING,EXPRESS,john.smith@example.com,TRK-2024-00001,2.5,USA,2024-01-15,Fragile items
+ORD-002,SHIPPED,STANDARD,maria.garcia@company.org,TRK-2024-00002,1.2,Canada,2024-01-14,
+ORD-003,IN_TRANSIT,OVERNIGHT,david.chen@email.com,TRK-2024-00003,5.0,UK,2024-01-13,Handle with care
+ORD-004,DELIVERED,EXPRESS,sarah.jones@test.com,TRK-2024-00004,0.8,Germany,2024-01-10,
+ORD-005,RETURNED,STANDARD,mike.wilson@example.com,TRK-2024-00005,3.3,France,2024-01-12,Customer refused
+ORD-006,INVALID_STATUS,EXPRESS,emma.brown@company.org,TRK-2024-00006,1.5,Spain,2024-01-15,
+ORD-007,SHIPPED,WRONG_PRIORITY,james.taylor@email.com,TRK-2024-00007,2.0,Italy,2024-01-14,
+ORD-008,IN_TRANSIT,STANDARD,invalid-email-format,TRK-2024-00008,4.2,Netherlands,2024-01-13,
+ORD-009,PENDING,EXPRESS,lisa.anderson@test.com,TRK-2024-00009,-0.5,Belgium,2024-01-15,Negative weight error
+ORD-010,SHIPPED,OVERNIGHT,robert.martin@example.com,TRK-2024-00010,abc,Australia,2024-01-14,Non-numeric weight
+ORD-011,,EXPRESS,amy.white@company.org,TRK-2024-00011,1.8,Japan,2024-01-15,Missing status
+ORD-012,DELIVERED,,kevin.lee@email.com,TRK-2024-00012,2.2,South Korea,2024-01-11,Missing priority
+ORD-013,PENDING,STANDARD,,TRK-2024-00013,0.9,Brazil,2024-01-15,Missing email
+ORD-014,SHIPPED,EXPRESS,nancy.clark@test.com,,1.1,Mexico,2024-01-14,Missing tracking
+ORD-015,IN_TRANSIT,OVERNIGHT,peter.hall@example.com,TRK-2024-00015,6.5,India,invalid-date,Invalid date format
+ORD-016,PENDING,STANDARD,susan.wright@company.org,TRK-2024-00016,12.0,China,2024-01-15,Heavy package
+ORD-017,DELIVERED,EXPRESS,"tom, jones@email.com",TRK-2024-00017,0.3,Singapore,2024-01-09,"Address: 123 Main St, Apt 4"
+ORD-018,SHIPPED,OVERNIGHT,jennifer.king@test.com,TRK-2024-00018,2.8,UAE,2024-01-14,Rush delivery
+ORD-019,RETURNED,STANDARD,chris.scott@example.com,TRK-2024-00019,1.6,Sweden,2024-01-08,Damaged in transit
+ORD-020,PENDING,EXPRESS,amanda.green@company.org,TRK-2024-00020,4.0,Norway,2024-01-15,Insurance required

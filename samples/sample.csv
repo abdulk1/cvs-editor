@@ -1,0 +1,15 @@
+status,priority,email,age,name
+NEW,HIGH,alice@example.com,28,Alice Johnson
+IN_PROGRESS,MEDIUM,bob@company.org,35,Bob Smith
+DONE,LOW,charlie@test.com,42,Charlie Brown
+INVALID_STATUS,HIGH,diana@example.com,29,Diana Ross
+NEW,WRONG_PRIORITY,eve@company.org,31,Eve Williams
+IN_PROGRESS,MEDIUM,invalid-email,25,Frank Miller
+DONE,HIGH,grace@test.com,-5,Grace Lee
+NEW,LOW,henry@example.com,abc,Henry Wilson
+,MEDIUM,jane@company.org,38,Jane Doe
+IN_PROGRESS,,kevin@test.com,45,Kevin Hart
+NEW,HIGH,,33,Lisa Park
+DONE,LOW,mike@example.com,,Mike Chen
+IN_PROGRESS,MEDIUM,sarah@company.org,27,"Sarah, O'Connor"
+NEW,HIGH,"quotes""test@example.com",30,"Test ""Quoted"" Name"
